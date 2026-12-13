@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UIDPay — пополнение Genshin Impact по UID</title>
+  <meta name="description" content="Мини-маркетплейс кристаллов сотворения: выберите пакет, сравните продавцов по цене, рейтингу и времени выполнения, сверьте UID и сервер перед оплатой.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="UIDPay, на главную">
+        <img src="img/logo.svg" width="32" height="32" alt="">
+        <span class="logo-text"><span class="logo-accent">UID</span>Pay</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <svg width="24" height="24" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <ul class="nav-list">
+          <li><a href="#how">Как это работает</a></li>
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#tariffs">Тарифы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a class="btn btn-primary" href="https://www.figma.com/proto/3MqttFItaYeQ4FA5RtX1CY/WebDesign-%D0%91%D1%80%D0%B0%D0%BD%D0%B8%D0%B2%D1%89%D1%83%D0%BA?node-id=2184-7114&amp;p=f&amp;viewport=609%2C393%2C0.12&amp;t=KQu30KbZxOZPprgd-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=2184%3A7114&amp;show-proto-sidebar=1&amp;page-id=2003%3A3893" target="_blank" rel="noopener">Открыть витрину</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-services">
+        <ul class="services" aria-label="Что умеет сервис">
+          <li class="service">
+            <picture><source srcset="img/art-1.webp" type="image/webp"><img src="img/art-1.jpg" width="464" height="200" alt=""></picture>
+            <span class="service-name">Пополнение по UID</span>
+          </li>
+          <li class="service">
+            <picture><source srcset="img/art-2.webp" type="image/webp"><img src="img/art-2.jpg" width="464" height="200" alt=""></picture>
+            <span class="service-name">Выбор продавца</span>
+          </li>
+          <li class="service">
+            <picture><source srcset="img/art-3.webp" type="image/webp"><img src="img/art-3.jpg" width="464" height="200" alt=""></picture>
+            <span class="service-name">Сверка UID и сервера</span>
+          </li>
+          <li class="service">
+            <picture><source srcset="img/art-4.webp" type="image/webp"><img src="img/art-4.jpg" width="464" height="200" alt=""></picture>
+            <span class="service-name">Статус заказа</span>
+          </li>
+          <li class="service">
+            <picture><source srcset="img/art-5.webp" type="image/webp"><img src="img/art-5.jpg" width="464" height="200" alt=""></picture>
+            <span class="service-name">Тарифы для продавцов</span>
+          </li>
+        </ul>
+      </div>
+      <div class="container hero-main">
+        <div class="hero-text">
+          <h1 class="hero-title" id="hero-title">Пополнение Genshin Impact по UID</h1>
+          <p class="lead">Выберите пакет кристаллов и сравните продавцов по цене, рейтингу и скорости. Перед оплатой сверите UID и сервер.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://www.figma.com/proto/3MqttFItaYeQ4FA5RtX1CY/WebDesign-%D0%91%D1%80%D0%B0%D0%BD%D0%B8%D0%B2%D1%89%D1%83%D0%BA?node-id=2184-7114&amp;p=f&amp;viewport=609%2C393%2C0.12&amp;t=KQu30KbZxOZPprgd-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=2184%3A7114&amp;show-proto-sidebar=1&amp;page-id=2003%3A3893" target="_blank" rel="noopener">Выбрать объявление</a>
+            <a class="btn btn-secondary" href="#how">Как это работает</a>
+          </div>
+        </div>
+        <picture class="shot">
+          <source srcset="img/vitrina.webp" type="image/webp">
+          <img src="img/vitrina.png" width="1440" height="900" alt="Витрина: выбран пакет 300 кристаллов, бонус первого пополнения 300 + 300 кристаллов и шесть продавцов с ценой от 399 ₽">
+        </picture>
+      </div>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="how-title">Как это работает</h2>
+          <p class="lead">Мини-маркетплейс кристаллов сотворения: покупатель выбирает пакет и оформляет заказ по UID, продавец выполняет пополнение.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3 class="h3">Выберите пакет и продавца</h3>
+            <p class="muted">Отметьте нужный пакет и сравните продавцов: цена, рейтинг, число заказов и время выполнения.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3 class="h3">Укажите UID и сервер</h3>
+            <p class="muted">Сверьте данные перед оплатой. При необходимости измените UID, сервер или выберите другое объявление.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3 class="h3">Следите за статусом</h3>
+            <p class="muted">Продавец пополнит аккаунт, статус обновится в разделе «Мои заказы».</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-tight-top" id="advantages" aria-labelledby="adv-title">
+      <div class="container">
+        <div class="section-head"><h2 class="h2" id="adv-title">Почему здесь удобно</h2></div>
+        <ul class="cards-4">
+          <li class="card">
+            <span class="icon-box" aria-hidden="true"><svg width="32" height="32" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M863-404 557-97q-9 8.5-20.25 12.75T514.25-80Q503-80 492-84.5T472-97L98-472q-8-8-13-18.96-5-10.95-5-23.04v-306q0-24.75 17.63-42.38Q115.25-880 140-880h307q12.07 0 23.39 4.87Q481.7-870.25 490-862l373 373q9.39 9 13.7 20.25 4.3 11.25 4.3 22.5t-4.5 22.75Q872-412 863-404ZM516-138l306-307-375-375H140v304l376 378ZM245-664q21 0 36.5-15.5T297-716q0-21-15.5-36.5T245-768q-21 0-36.5 15.5T193-716q0 21 15.5 36.5T245-664Zm236 185Z"/></svg></span>
+            <h3 class="h3">Полная цена сразу</h3>
+            <p class="muted">В карточке продавца указана итоговая цена без скрытых комиссий и доплат.</p>
+          </li>
+          <li class="card">
+            <span class="icon-box" aria-hidden="true"><svg width="32" height="32" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M140-277v97h680v-97H140Zm0-443h125q-5-9-8-22.5t-3-24.5q0-47 33-80t79-33q31 0 57 15.5t41 39.5l16 26 17-26q16-25 41-40t54-15q48 0 81 32.5t33 80.5q0 11-2.5 22t-7.5 25h124q24 0 42 18t18 42v480q0 24-18 42t-42 18H140q-24 0-42-18t-18-42v-480q0-24 18-42t42-18Zm0 336h680v-276H571l100 139-48 36-143-198-143 198-48-36 100-139H140v276Zm264.5-345.5Q420-745 420-767t-15.5-37.5Q389-820 367-820t-37.5 15.5Q314-789 314-767t15.5 37.5Q345-714 367-714t37.5-15.5ZM592-714q23 0 38.5-15.5T646-767q0-22-15.5-37.5T592-820q-21 0-36.5 15.5T540-767q0 22 15.5 37.5T592-714Z"/></svg></span>
+            <h3 class="h3">Бонус без мелкого шрифта</h3>
+            <p class="muted">Бонус первого пополнения показан над списком продавцов и одинаков у всех.</p>
+          </li>
+          <li class="card">
+            <span class="icon-box" aria-hidden="true"><svg width="32" height="32" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M132-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h696q24 0 42 18t18 42v600q0 24-18 42t-42 18H132Zm0-60h696v-600H132v600Zm68-100h200v-80H200v80Zm382-80 198-198-57-57-141 142-57-57-56 57 113 113Zm-382-80h200v-80H200v80Zm0-160h200v-80H200v80Zm-68 420v-600 600Z"/></svg></span>
+            <h3 class="h3">Сверка перед оплатой</h3>
+            <p class="muted">Перед оплатой вы проверяете пакет, UID и сервер. Если UID не похож на сервер, мы предупредим.</p>
+          </li>
+          <li class="card">
+            <span class="icon-box" aria-hidden="true"><svg width="32" height="32" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="m627-287 45-45-159-160v-201h-60v225l174 181ZM480-80q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-82 31.5-155t86-127.5Q252-817 325-848.5T480-880q82 0 155 31.5t127.5 86Q817-708 848.5-635T880-480q0 82-31.5 155t-86 127.5Q708-143 635-111.5T480-80Zm0-400Zm0 340q140 0 240-100t100-240q0-140-100-240T480-820q-140 0-240 100T140-480q0 140 100 240t240 100Z"/></svg></span>
+            <h3 class="h3">Статус заказа онлайн</h3>
+            <p class="muted">В разделе «Мои заказы» видно, когда продавец взял заказ и когда пополнил аккаунт.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-art" id="screens" aria-labelledby="screens-title">
+      <div class="container">
+        <div class="section-head"><h2 class="h2" id="screens-title">Как выглядит сервис</h2></div>
+        <ul class="shots">
+          <li>
+            <figure>
+              <picture class="shot">
+                <source srcset="img/vitrina.webp" type="image/webp">
+                <img src="img/vitrina.png" width="1440" height="900" loading="lazy" alt="Витрина: переключатели пакетов, плашка бонуса и карточки продавцов с ценой, рейтингом и временем выполнения">
+              </picture>
+              <figcaption>Витрина: пакет, бонус и продавцы</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <picture class="shot">
+                <source srcset="img/sverka.webp" type="image/webp">
+                <img src="img/sverka.png" width="1440" height="900" loading="lazy" alt="Сверка заказа: продавец Crystal Shop, 300 кристаллов, бонус при первом пополнении, UID и сервер, итоговая цена 399 ₽">
+              </picture>
+              <figcaption>Сверка заказа перед оплатой</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <picture class="shot">
+                <source srcset="img/zakaz.webp" type="image/webp">
+                <img src="img/zakaz.png" width="1440" height="900" loading="lazy" alt="Страница заказа №1024 со статусом «Оплачен» и деталями заказа">
+              </picture>
+              <figcaption>Статус заказа после оплаты</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="tariffs" aria-labelledby="tariffs-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="tariffs-title">Тарифы для продавцов</h2>
+          <p class="lead">Продавцы выполняют заказы и получают оплату за вычетом комиссии.</p>
+        </div>
+        <div class="plans">
+          <article class="plan" aria-labelledby="plan-basic">
+            <h3 class="h3" id="plan-basic">Базовый тариф</h3>
+            <div>
+              <p class="plan-price"><strong>0 ₽</strong><span class="muted">без абонентской платы</span></p>
+              <p><b>Комиссия 10% с заказа</b></p>
+            </div>
+            <ul class="plan-features">
+              <li>Входящие заказы и смена статуса</li>
+              <li>Уведомления о новых заказах</li>
+            </ul>
+            <p class="plan-note">Подходит, если заказов немного.</p>
+            <p class="muted">Для старта, без абонентской платы</p>
+          </article>
+          <article class="plan" aria-labelledby="plan-paid">
+            <h3 class="h3" id="plan-paid">Платный тариф</h3>
+            <div>
+              <p class="plan-price"><strong>990 ₽</strong><span class="muted">в месяц</span></p>
+              <p><b>Комиссия 5% с заказа</b></p>
+            </div>
+            <ul class="plan-features">
+              <li>Всё, что есть в базовом</li>
+              <li>Комиссия ниже в 2 раза</li>
+            </ul>
+            <p class="plan-note">Окупается от 19 800 ₽ оборота в месяц, это около 50 заказов по 399 ₽.</p>
+            <a class="btn btn-primary btn-block" href="mailto:sellers@example.com?subject=%D0%9F%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D1%82%D0%B0%D1%80%D0%B8%D1%84">Стать продавцом</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts">
+        <div>
+          <h2 class="h2" id="contacts-title">Контакты</h2>
+          <dl class="contacts-list">
+            <dt>Поддержка покупателей</dt>
+            <dd><a href="mailto:support@example.com">support@example.com</a></dd>
+            <dt>Для продавцов</dt>
+            <dd><a href="mailto:sellers@example.com">sellers@example.com</a></dd>
+          </dl>
+          <p class="muted contacts-note">Отвечаем в течение рабочего дня.</p>
+        </div>
+
+        <form class="form" id="contact-form" novalidate aria-labelledby="form-title">
+          <h3 class="h3" id="form-title">Напишите нам</h3>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-error" required>
+            <p class="error-text" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" placeholder="Опишите вопрос" aria-describedby="message-error" required></textarea>
+            <p class="error-text" id="message-error" aria-live="polite"></p>
+          </div>
+          <div>
+            <label class="check" for="consent">
+              <input id="consent" name="consent" type="checkbox" aria-describedby="consent-error" required>
+              <span>Согласен на обработку персональных данных по <a href="privacy.html">политике конфиденциальности</a></span>
+            </label>
+            <p class="error-text" id="consent-error" aria-live="polite"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Отправить</button>
+          <p class="form-success" id="form-success" tabindex="-1" role="status" hidden>Спасибо! Форма работает в демонстрационном режиме, сообщение не отправлено.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Правовая информация">
+        <ul class="footer-links">
+          <li><a href="privacy.html">Политика конфиденциальности</a></li>
+          <li><a href="offer.html">Пользовательское соглашение и оферта</a></li>
+          <li><a href="cookies.html">Политика cookies</a></li>
+          <li><a href="mailto:support@example.com">Поддержка</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Согласие на cookies" hidden>
+    <div class="cookie-text">
+      <p><b>Мы используем cookies</b></p>
+      <p class="caption">Необходимые cookies нужны для входа и оформления заказа. Аналитические помогают улучшать сервис, их включим только с вашего согласия.</p>
+      <p class="caption"><a href="cookies.html">Политика cookies</a></p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn btn-secondary" type="button" data-consent="necessary">Только необходимые</button>
+      <button class="btn btn-secondary" type="button" data-consent="all">Принять все</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
